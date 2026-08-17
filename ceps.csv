@@ -1,0 +1,5 @@
+;cep;logradouro;complemento;unidade;bairro;localidade;uf;estado;regiao;ibge;gia;ddd;siafi
+0;01310-100;Avenida Paulista;de 612 a 1510 - lado par;;Bela Vista;São Paulo;SP;São Paulo;Sudeste;3550308;1004;11;7107
+1;20040-010;Avenida Presidente Vargas;até 309 - lado ímpar;;Centro;Rio de Janeiro;RJ;Rio de Janeiro;Sudeste;3304557;;21;6001
+2;30140-100;Rua Cláudio Manoel;até 399/400;;Funcionários;Belo Horizonte;MG;Minas Gerais;Sudeste;3106200;;31;4123
+3;08790-020;Rua Jair Salvarani;;;Vila Oliveira;Mogi das Cruzes;SP;São Paulo;Sudeste;3530607;4546;11;6713
