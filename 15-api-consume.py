@@ -11,8 +11,7 @@ first_request.text
 new_cep = [
     "01310-100",   
     "20040-010", 
-    "30140-100",
-    "08790-020"
+    "30140-100"
 ]
 
 data_get = []
@@ -25,6 +24,7 @@ data_get
 #%%
 dataset = pd.DataFrame(data_get)
 dataset
+
 # %%
 
 #%%
